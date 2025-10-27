@@ -1,0 +1,1 @@
+hola hola hola como están quiero hacer un resumen acerca de este audio de voz para ver cómo funciona una aplicación que voy a utilizar con Python
